@@ -60,8 +60,8 @@
     <rect class="bar" x="137.2" y="93.5" width="4.8" height="11.5" />
     <rect class="bar" x="143.0" y="93.5" width="4.8" height="11.5" />
   </g>
-  <!-- C# -->
-  <text class="lang-text" x="20" y="123.5">C#</text>
+  <!-- Python -->
+  <text class="lang-text" x="20" y="123.5">Python</text>
   <g>
     <rect class="bar" x="114.0" y="114.0" width="4.8" height="11.5" />
     <rect class="bar" x="119.8" y="114.0" width="4.8" height="11.5" />
@@ -69,8 +69,8 @@
     <rect class="bar" x="131.4" y="114.0" width="4.8" height="11.5" />
     <rect class="bar" x="137.2" y="114.0" width="4.8" height="11.5" />
   </g>
-  <!-- Python -->
-  <text class="lang-text" x="20" y="144.0">Python</text>
+  <!-- C# -->
+  <text class="lang-text" x="20" y="144.0">C#</text>
   <g>
     <rect class="bar" x="114.0" y="134.5" width="4.8" height="11.5" />
     <rect class="bar" x="119.8" y="134.5" width="4.8" height="11.5" />
@@ -103,14 +103,14 @@
     <rect class="bar" x="125.6" y="196.0" width="4.8" height="11.5" />
     <rect class="bar" x="131.4" y="196.0" width="4.8" height="11.5" />
   </g>
-  <!-- Java -->
-  <text class="lang-text" x="20" y="226.0">Java</text>
+  <!-- Solidity -->
+  <text class="lang-text" x="20" y="226.0">Solidity</text>
   <g>
     <rect class="bar" x="114.0" y="216.5" width="4.8" height="11.5" />
     <rect class="bar" x="119.8" y="216.5" width="4.8" height="11.5" />
   </g>
-  <!-- Kotlin -->
-  <text class="lang-text" x="20" y="246.5">Kotlin</text>
+  <!-- Java -->
+  <text class="lang-text" x="20" y="246.5">Java</text>
   <g>
     <rect class="bar" x="114.0" y="237.0" width="4.8" height="11.5" />
     <rect class="bar" x="119.8" y="237.0" width="4.8" height="11.5" />
